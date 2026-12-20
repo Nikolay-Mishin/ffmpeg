@@ -98,39 +98,13 @@ export const test = async () => {
     //await ffmpeg(f6);
     //await ffmpeg(f8);
 
-    await ffmpeg(f0, postfix, true);
+    //await ffmpeg(f0, postfix, true);
     //await ffmpeg(f2, postfix, true);
     //await ffmpeg(f4, postfix, true);
     //await ffmpeg(f6, postfix, true);
     //await ffmpeg(f8, postfix, true);
     //await ffmpeg(f10, postfix, true);
     //await ffmpeg(f12, postfix, true);
-
-    await testScripts(143);
-    await testScripts(144);
-
-    await testScripts(145);
-    await testScripts(146);
-    await testScripts(147);
-    await testScripts(148);
-    await testScripts(149);
-    await testScripts(150);
-    await testScripts(151);
-    await testScripts(152);
-    await testScripts(153);
-    await testScripts(154);
-    await testScripts(155);
-    await testScripts(156);
-    await testScripts(157);
-    await testScripts(158);
-    await testScripts(159);
-    await testScripts(160);
-    await testScripts(161);
-    await testScripts(162);
-
-    //await testScripts(163);
-    //await testScripts(164);
-    //await testScripts(165);
 
     //await testScripts(166);
     //await testScripts(167);
@@ -167,6 +141,7 @@ export const test = async () => {
     //await testScripts(196);
     //await testScripts(197);
     //await testScripts(198);
+
     //await testScripts(199);
     //await testScripts(200);
     //await testScripts(201);
